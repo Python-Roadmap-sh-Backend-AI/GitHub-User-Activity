@@ -1,5 +1,6 @@
 import sys
 import urllib.request
+import json
 
 
 
@@ -15,3 +16,6 @@ print(data)
 
 text = data.decode
 print(text)
+
+event = json.load(text)
+print(event)
